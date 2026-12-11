@@ -158,7 +158,7 @@ Article text:
 
 Article text:
 
-> Notre Dame #39;s new football coach makes debut today. A new era in Notre Dame football began at 8:42 pm Sunday as Charlie Weis whisked through the halls of the Joyce Center. Weis exited the dark blue Chevy sport utility vehicle
+> Notre Dame #39;s new football coach makes debut today. A new era in Notre Dame football began at 8:42 pm Sunday as Charlie Weis whisked through the halls of the Joyce Center. Weis exited the dark blue Chevy sport utility vehicle 
 
 ### DOC_04537 — Sports
 
@@ -169,7 +169,7 @@ Article text:
 
 Article text:
 
-> Chelsea Football Club star named in drugs scandal Chelsea Football Club striker Adrian Mutu has been named as the player who has reportedly failed a drugs test. The Mail on Sunday claimed a top Premiership star had failed a random drugs test, and widespread
+> Chelsea Football Club star named in drugs scandal Chelsea Football Club striker Adrian Mutu has been named as the player who has reportedly failed a drugs test. The Mail on Sunday claimed a top Premiership star had failed a random drugs test, and widespread 
 
 ### DOC_08005 — Sports
 
@@ -342,7 +342,7 @@ Article text:
 
 Article text:
 
-> Guest Column Addressing Global Imbalances is Within the Realm of &lt;b&gt;...&lt;/b&gt; THE global economy is slowly recovering, and with it hopes for a sustained period of economic growth in all regions. South Africa #39;s economic future is tied to that of the rest of the world and for this reason
+> Guest Column Addressing Global Imbalances is Within the Realm of &lt;b&gt;...&lt;/b&gt; THE global economy is slowly recovering, and with it hopes for a sustained period of economic growth in all regions. South Africa #39;s economic future is tied to that of the rest of the world and for this reason 
 
 ### DOC_05369 — Business
 

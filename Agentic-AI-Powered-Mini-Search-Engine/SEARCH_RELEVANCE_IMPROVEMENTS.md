@@ -1,7 +1,7 @@
 # Search Relevance and Evidence Review
 
-**Validation date:** 2026-12-10
-**Corpus:** `data/raw/ag_news_10000.csv` (10,000 documents)
+**Validation date:** 2026-12-10  
+**Corpus:** `data/raw/ag_news_10000.csv` (10,000 documents)  
 **Workflow:** existing five-node LangGraph pipeline; local Ollama Llama 3.2 and Nomic embeddings
 
 ## Root causes
